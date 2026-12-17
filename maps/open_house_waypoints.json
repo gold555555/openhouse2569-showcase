@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "frame_id": "map",
+  "map_yaml": "open_house_manual.yaml",
+  "map_image_sha256": "01e92ffddc30cb336e7acd1c15f02f79b450f83d6d2e5eb8bbe04aeee796a08c",
+  "map_yaml_sha256": "67cb3baac43366d5992ce8bdc2472af5094f2f722d6d9aab4f4766c7b48b9b1d",
+  "resolution_m": 0.05,
+  "navigation_verified": false,
+  "demo_only": true,
+  "waypoints": {
+    "A": {
+      "position": {
+        "x": -0.6,
+        "y": -0.6,
+        "z": 0.0
+      },
+      "orientation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "yaw_rad": 0.0,
+      "clearance_to_nonfree_m": 0.3,
+      "placement": "synthetic example only"
+    },
+    "B": {
+      "position": {
+        "x": -0.6,
+        "y": 0.6,
+        "z": 0.0
+      },
+      "orientation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "yaw_rad": 0.0,
+      "clearance_to_nonfree_m": 0.3,
+      "placement": "synthetic example only"
+    },
+    "C": {
+      "position": {
+        "x": 0.6,
+        "y": 0.6,
+        "z": 0.0
+      },
+      "orientation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "yaw_rad": 0.0,
+      "clearance_to_nonfree_m": 0.3,
+      "placement": "synthetic example only"
+    },
+    "D": {
+      "position": {
+        "x": 0.6,
+        "y": -0.6,
+        "z": 0.0
+      },
+      "orientation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "yaw_rad": 0.0,
+      "clearance_to_nonfree_m": 0.3,
+      "placement": "synthetic example only"
+    }
+  }
+}
