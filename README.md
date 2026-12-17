@@ -81,11 +81,3 @@ colcon build --symlink-install
 การตรวจจับ container exit ช่วยแจ้งการล้มได้ แต่ยังไม่ใช่หลักฐานว่าแก้สาเหตุภายใน Nav2 สำเร็จ
 RViz บน VMware เคยมีปัญหา GLSL/shutdown จึงมีตัวเลือก software rendering ใน supervisor
 
-## สิทธิ์และความเป็นส่วนตัว
-
-ไม่มี SSH keys, API keys, Wi-Fi passwords, `.env`, packet capture, runtime logs,
-ฐานข้อมูลคำสั่ง, ภาพกล้อง หรือไฟล์เอกสารภายในในชุดแสดงผลงาน
-ไม่ได้นำ Git history จาก repository ภายในมาใช้
-
-ยังไม่ได้กำหนด license รวมใหม่สำหรับโครงการนี้
-คงคำประกาศ copyright/license ที่มีอยู่ในแต่ละส่วน และใช้ dependencies ตามสิทธิ์ของต้นทาง
