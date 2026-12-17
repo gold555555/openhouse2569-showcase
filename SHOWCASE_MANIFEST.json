@@ -1,0 +1,402 @@
+{
+  "edition": "public-showcase",
+  "synthetic_map": true,
+  "checks": {
+    "python_syntax_files": 59,
+    "selected_unit_tests_passed": 43
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "9271d36cad809b63f6ea369671c3e702861211d23aa25dc66ec5b3205e936e0b"
+    },
+    {
+      "path": "README.md",
+      "sha256": "50d1771cf355749009e83e7e231923f34ca0c32739e45905d9833ec578b99675"
+    },
+    {
+      "path": "docs/INTERFACES.md",
+      "sha256": "cc0c38a0113bc6ceadda3e677cb57da2b65bd6b284039e0d278fdbea06d41593"
+    },
+    {
+      "path": "llm_robot_ws/src/ai_interfaces/action/GuideToDestination.action",
+      "sha256": "e5bcd47d85e80bcacadbec30c551430c176b80300307b8e0d3f4547e1d8df05b"
+    },
+    {
+      "path": "llm_robot_ws/src/ai_interfaces/msg/NavigationState.msg",
+      "sha256": "600e64a4de826a057dd28e30930c62605272f9f99674e31a9b26554754ee19fe"
+    },
+    {
+      "path": "llm_robot_ws/src/ai_interfaces/msg/SceneObservation.msg",
+      "sha256": "82dab50efd50ff50923cec398ead5d9605a58542d035f18dd3638ac6ee2c23a3"
+    },
+    {
+      "path": "llm_robot_ws/src/ai_interfaces/msg/Subtitle.msg",
+      "sha256": "b3bc8aa9683fb8a766fffd9f670de26f83719c7ea611127a2955fd3c61034e29"
+    },
+    {
+      "path": "llm_robot_ws/src/ai_interfaces/msg/UserRequest.msg",
+      "sha256": "f3ac02636c20709f81ab7da9e14bb431b9c630cea38b25daff62fa4d798e4723"
+    },
+    {
+      "path": "llm_robot_ws/src/ai_interfaces/package.xml",
+      "sha256": "f0117ffdd2491b6ca273b5aa333886bd8d1d57cf08b2a6658a6a00fb2255cd55"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/package.xml",
+      "sha256": "7ddf0eff24b176944d025f90083b1fe5bd571e70f94c83d053b595b57f870df4"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/resource/robot_bridge",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/robot_bridge/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/robot_bridge/nav2_backend.py",
+      "sha256": "048c186e9aba638732e58e4d5bd3519c094b32e6d0d56f9b82d0aa33daeb7c11"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/robot_bridge/request_store.py",
+      "sha256": "b849a155975a7e2fa27c44947e4be53a07276caec31fd15981618899bd3a4e7e"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/robot_bridge/robot_bridge_node.py",
+      "sha256": "434ac6f34526bf8f639a2bd4c7f8dc01c26381c710bce7f8206c1d24e6c5e563"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/robot_bridge/runtime_map.py",
+      "sha256": "a1e60e49effbce6ea2af32323d7ac4ab77fce36c734cb4cfc16f9dbf0df6312e"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/robot_bridge/waypoints.py",
+      "sha256": "77b45553dd86ae91fc255ca3824e96b6d4f626df593f8a4afc06f86482af0c61"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/setup.cfg",
+      "sha256": "650024691d7dceda03f4f99c20beed2c4876a1ca7b4fa1a46bad370d73380bc3"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/setup.py",
+      "sha256": "59d32a338a7202b287351058e796c8fa1eeabc04adf684c382c773744091dd88"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/test/test_abc_destinations.py",
+      "sha256": "d0b540d62d6189c89b37c6873433409af4268837ff99ed826c6df446a59ae6fd"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/test/test_copyright.py",
+      "sha256": "ea71bbbc6247b5c14d176ed09f39ee274d563cc9b2ec355828ea451ceff31757"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/test/test_edge_safety.py",
+      "sha256": "acc0aa1531f94dd2e4a1c208ea85e1342f2dc3bb811937eb159523f7d5f1ba0f"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/test/test_flake8.py",
+      "sha256": "37a813a0507f0ce51a2d0b57312d2cc078a0307a3ca85580ea801b0d2f9755d2"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/test/test_nav2_backend.py",
+      "sha256": "d8f71f3e26de8fe9f34c6679187f4c8984a1e80e5fbc0513f15932d8b7f0de0e"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/test/test_nav2_wire.py",
+      "sha256": "72ee0214b4489a42e086c68fd93b2eefe27672e68b3a2d74a69e1f3cc1dca3e4"
+    },
+    {
+      "path": "llm_robot_ws/src/robot_bridge/test/test_pep257.py",
+      "sha256": "e8b88d49ee296987b1b40069f81019b5fa09b1aa1bfee9a1faae45bb5cf53eda"
+    },
+    {
+      "path": "mapper_params_tb3_real.yaml",
+      "sha256": "a47dcd2ade5929b491d1897df539dceeabaaa3bfe6dc0d39f1f7af6c53d79a8c"
+    },
+    {
+      "path": "maps/open_house_manual.pgm",
+      "sha256": "01e92ffddc30cb336e7acd1c15f02f79b450f83d6d2e5eb8bbe04aeee796a08c"
+    },
+    {
+      "path": "maps/open_house_manual.yaml",
+      "sha256": "67cb3baac43366d5992ce8bdc2472af5094f2f722d6d9aab4f4766c7b48b9b1d"
+    },
+    {
+      "path": "maps/open_house_waypoints.json",
+      "sha256": "f03b7ba18bcf66bcdc2e4d495582819ac66725924e9668e33fd2fe7635639431"
+    },
+    {
+      "path": "tb3_tools/action_latency_probe.py",
+      "sha256": "d4968fca942c142f194999d2198239b674a579bb38c5cab02f8b554e3cc15688"
+    },
+    {
+      "path": "tb3_tools/bot_bringup.sh",
+      "sha256": "3fbfade0958a22a10977501637c77e10ac4110621e8dd9c0320086bbbeff7d8f"
+    },
+    {
+      "path": "tb3_tools/check_mapping_input.py",
+      "sha256": "451f9c3214cf78f9c18436b95f6174ada4c5175607233293977b0cfd0fde7425"
+    },
+    {
+      "path": "tb3_tools/create_waypoints.py",
+      "sha256": "4de68b0905e53eb53577e411dc42f66b760b7fd76984250146e8afe240d2d763"
+    },
+    {
+      "path": "tb3_tools/deploy_pi_navigation.py",
+      "sha256": "0f33f0b1e27bbe6fcf8d6430612d21b49c47bacc4a950a7071d74ff2f68ab688"
+    },
+    {
+      "path": "tb3_tools/go_to.py",
+      "sha256": "7cf1752b64912c0adaf744ec95bb84c8c238b674f157c8eb05185693a3b526ca"
+    },
+    {
+      "path": "tb3_tools/link_health_probe.py",
+      "sha256": "83e4befdcdf1af1694b344511e58605bb7380fc8074f6d07134b72509cd8cc19"
+    },
+    {
+      "path": "tb3_tools/mapping_motion.py",
+      "sha256": "706f38e0fda0697f2ab4df07e1936c2fa05cd4c9c646a02b9aa66add8622f116"
+    },
+    {
+      "path": "tb3_tools/mapping_motor.py",
+      "sha256": "757399c9a7c34fc054ad75c35a9e8c02a6b8fabac4877556d85bca126ff104bc"
+    },
+    {
+      "path": "tb3_tools/mapping_probe.py",
+      "sha256": "e0c279e1e6e8e7dbc7f6d7d25553a1f33045194656df9aad9ede1c7fd03bd122"
+    },
+    {
+      "path": "tb3_tools/nav2_open_house.yaml",
+      "sha256": "59484eaf72db4370df593ab5c5bd901c6e7685f696c289bb42e19ab57a887c3b"
+    },
+    {
+      "path": "tb3_tools/nav2_startup.py",
+      "sha256": "1e8cc9c4caaf4d5a5a2c9bff83ce2101238cc7538412ee4927d5f11bbb225e24"
+    },
+    {
+      "path": "tb3_tools/navigation.launch.py",
+      "sha256": "ff19257d262b3bc1bb26b553332eb1340ad09c4a01df57b75e1f9a4d6764b228"
+    },
+    {
+      "path": "tb3_tools/navigation_health.py",
+      "sha256": "e98a3672ca5b162fd356f798bc5e7a249bfa5465ed0a3eea2add0b3850560ed7"
+    },
+    {
+      "path": "tb3_tools/navigation_vm.rviz",
+      "sha256": "32edfed0c7cb1363c47dcedfd5abf165da40d60024258e4665feba087fa5016d"
+    },
+    {
+      "path": "tb3_tools/pi_env.sh",
+      "sha256": "083aead0ad9447c6d312079a5d05d3ba10d9f181cc280a5bfe24db7688a44da8"
+    },
+    {
+      "path": "tb3_tools/record_navigation_inputs.py",
+      "sha256": "faf5ae466763717894e5dc64b6a6182340d2b5bb43b55d5cfa60c5d4ec06c88e"
+    },
+    {
+      "path": "tb3_tools/recover_navigation.py",
+      "sha256": "bd7a741bcdf4d28fa122f137fa7b6bddeb55adb351241e6ef0490af277ecfa20"
+    },
+    {
+      "path": "tb3_tools/recover_stopped_request.py",
+      "sha256": "db4dfc096a4f45a4f4b2166d6efe72b231815e2519c4ee9c460636562defeda9"
+    },
+    {
+      "path": "tb3_tools/ssh_route.py",
+      "sha256": "c86be58d540b28c03037775735a01831fe096bcbf427c684daaacd488a17dee1"
+    },
+    {
+      "path": "tb3_tools/start_bot.sh",
+      "sha256": "1c3442ab719525065bbc57cb1fe6e811c65a5327780b643f7cecd743740d9a08"
+    },
+    {
+      "path": "tb3_tools/start_discovery.sh",
+      "sha256": "48a84ac4501427e836b0084f870862070314a2c85ab31fa1b9f54234d4c94573"
+    },
+    {
+      "path": "tb3_tools/start_mapping.sh",
+      "sha256": "a86a6d2577b92b8ba489f8e2e45d8233ac03fa8546ec367754d6065f082dc73c"
+    },
+    {
+      "path": "tb3_tools/start_navigation.sh",
+      "sha256": "54b75eaedb79a8beab3b7c810fa27b4feb5ebd617a05cdcd121990e25fee74ab"
+    },
+    {
+      "path": "tb3_tools/stop_pi_session.py",
+      "sha256": "85dae071721059c8309bc714b2cd1d34db5abefda26ea7dbf6f7909ce02b0d00"
+    },
+    {
+      "path": "tb3_tools/sync_bot.py",
+      "sha256": "2e11468ccd645c4dc5b878ccf2b1362c9186dd824b116f6f779e9f621c81cb81"
+    },
+    {
+      "path": "tb3_tools/sync_bot.sh",
+      "sha256": "a1072ea97253001cd77a5c051efbad4f86141da7394a936cd0d7f117c6b0a019"
+    },
+    {
+      "path": "tb3_tools/tb3_network.py",
+      "sha256": "3f54ca8f7e7c520d022c044cda70280f7eb619ad37cc5d260aeb475536741bbf"
+    },
+    {
+      "path": "tb3_tools/test_health_report.py",
+      "sha256": "97cb98963609e64f52c8cc6a83ddbce003a6a6a98d353b1e851a4d099b0a6560"
+    },
+    {
+      "path": "tb3_tools/test_live_recovery.py",
+      "sha256": "132d70a400e37a1cf2530bbcc915fabd291035352819e33cecdb4e1047e81d5b"
+    },
+    {
+      "path": "tb3_tools/test_motor_reply.py",
+      "sha256": "2948e0061ba9affe006e2541fa420f6693131a87b07beabd05c248616208b604"
+    },
+    {
+      "path": "tb3_tools/test_network.py",
+      "sha256": "04dcb894d0cc8f95a7dfefc5e25a12556b18f33efc6a2de0e2864ded68517968"
+    },
+    {
+      "path": "tb3_tools/test_recovery.py",
+      "sha256": "7894c0008df00e6826c757a6d72d4f8d4f87fe103b14e77b495e90bdc619eef9"
+    },
+    {
+      "path": "tb3_tools/test_stack.py",
+      "sha256": "e9412228b7832975a2d9fad178ad9f6db200e53caf9d806360c1b0979973266c"
+    },
+    {
+      "path": "tb3_tools/test_startup_confirmation.py",
+      "sha256": "abab1de0571d81b75f398322884afe088ed26e152e5e8d68d55af65d683b4951"
+    },
+    {
+      "path": "tb3_tools/test_startup_phases.py",
+      "sha256": "6349905d352a9df68ef2f6da42211adbce905660550ab90db7e387301417bcba"
+    },
+    {
+      "path": "tb3_tools/test_startup_timeout.py",
+      "sha256": "40e257d8ebe062f432255ba78d56a17161277d496191070732b01409d72a4ff0"
+    },
+    {
+      "path": "tb3_tools/test_stop_pi_session.py",
+      "sha256": "609381e23b5d5057d28ca0ecadb70f821d0b5b1be2a2b71e77a8e13e37c3b7fa"
+    },
+    {
+      "path": "tb3_tools/test_sync_idle.py",
+      "sha256": "142849c6e0768f382a013801be31cdfabcf11a27ad0f98452c029e181745a2ec"
+    },
+    {
+      "path": "tb3_tools/turtlebot_stack.py",
+      "sha256": "80ad2975921e0f3c3b7da328d2388608638998c20ab7db3366abfcbcd2feee64"
+    },
+    {
+      "path": "tb3_tools/vm_env.sh",
+      "sha256": "decfd43f351d69b15b1c843845e5d6e030bcc58cf2b424b16499690efbe685a1"
+    },
+    {
+      "path": "turtlebot.sh",
+      "sha256": "54d9cffdefe1392df49adaa1c0c1b04c76e885d6581b8c6e17cb9331fbde7c60"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/install_vm.sh",
+      "sha256": "cb57ff4c4e3cfaaa6e7cfd76b996acf15aa16ce533e24dd053d4009518d173c5"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/start_vlm_bridge.sh",
+      "sha256": "fbf10507a7f45fe07db4751432f96c0449caa9388f4f9950ec6d3ae3238d251e"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/vlm_bridge/package.xml",
+      "sha256": "02a873f0b0cd74c0261eca881ff31c04790d2fc3e3d8b9d52ebcadee7c711c6a"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/vlm_bridge/resource/vlm_bridge",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/vlm_bridge/setup.cfg",
+      "sha256": "cb0bf31ea534fe74d883fdef2265aa94737ed4337b5e83209fbcb1f47c782091"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/vlm_bridge/setup.py",
+      "sha256": "2ccbf95401fd34291b7e015d42c93ce371256e6311d62d61c716408df5a8d598"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/vlm_bridge/vlm_bridge/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/vlm_bridge/vlm_bridge/bridge_node.py",
+      "sha256": "cca79ec9b4d06a799cde50b107f4f6c20a25629ddc01a4e9841c171a90eb4861"
+    },
+    {
+      "path": "vlm_bridge_v1/robot_vm/vlm_bridge/vlm_bridge/mock_camera.py",
+      "sha256": "b53392f293b391e412a9e199fd063269360c4482ce07455a1118138f2b02ae3b"
+    },
+    {
+      "path": "vlm_bridge_ws/src/vlm_bridge/package.xml",
+      "sha256": "7168af6d2a5bf2b5639e7be569f9dcca9c27ef3266bd7d45d95429debc61e3f0"
+    },
+    {
+      "path": "vlm_bridge_ws/src/vlm_bridge/resource/vlm_bridge",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vlm_bridge_ws/src/vlm_bridge/setup.cfg",
+      "sha256": "cb0bf31ea534fe74d883fdef2265aa94737ed4337b5e83209fbcb1f47c782091"
+    },
+    {
+      "path": "vlm_bridge_ws/src/vlm_bridge/setup.py",
+      "sha256": "2ccbf95401fd34291b7e015d42c93ce371256e6311d62d61c716408df5a8d598"
+    },
+    {
+      "path": "vlm_bridge_ws/src/vlm_bridge/vlm_bridge/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vlm_bridge_ws/src/vlm_bridge/vlm_bridge/bridge_node.py",
+      "sha256": "5b146e516037b2143e405e5503765cafcc1a423b5d7d36f348119f747885f81e"
+    },
+    {
+      "path": "vlm_bridge_ws/src/vlm_bridge/vlm_bridge/mock_camera.py",
+      "sha256": "b53392f293b391e412a9e199fd063269360c4482ce07455a1118138f2b02ae3b"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/package.xml",
+      "sha256": "2dc2eed77638d58c0a2bf505059204425e73fdd67c888a2d145e6b29331b2c8e"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/resource/vr_bridge",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/setup.cfg",
+      "sha256": "6ce7c46853e6c4d3303162144ec5a0b8622af5fb898e3f08e55382a0dea27556"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/setup.py",
+      "sha256": "106e45d9777ced6a1b617df60812e3c63d26fc965a1bb073d8d94de33fa58eff"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/test/test_copyright.py",
+      "sha256": "ea71bbbc6247b5c14d176ed09f39ee274d563cc9b2ec355828ea451ceff31757"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/test/test_flake8.py",
+      "sha256": "37a813a0507f0ce51a2d0b57312d2cc078a0307a3ca85580ea801b0d2f9755d2"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/test/test_pep257.py",
+      "sha256": "e8b88d49ee296987b1b40069f81019b5fa09b1aa1bfee9a1faae45bb5cf53eda"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/vr_bridge/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/vr_bridge/arena_config.json",
+      "sha256": "7d4ae180d36af3b81fad30eaeca334ff24402bc1134bff077747def8ea663ca5"
+    },
+    {
+      "path": "vr_bridge_ws/src/vr_bridge/vr_bridge/vr_bridge_node.py",
+      "sha256": "dda7c3a50676a4fe28395bf986bd542fec353fd0c599c79179fce13f8617d79d"
+    }
+  ]
+}

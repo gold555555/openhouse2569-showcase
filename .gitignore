@@ -1,0 +1,39 @@
+# ROS / Python generated output
+**/build/
+**/install/
+**/log/
+**/logs/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+# Machine credentials and state
+.env
+.env.*
+!.env.example
+.ssh/
+.tb3_stack/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+known_hosts*
+*.sqlite*
+*.db
+*.sock
+*.pcap
+*.pcapng
+*.log
+*.crash
+# Backups / local configuration
+*.bak
+*.bak_*
+*.before-*
+*.backup*
+robot_endpoints.env
+super_client_configuration_file.xml
+.config/
+# Captured camera media
+**/demo_camera.jpg
