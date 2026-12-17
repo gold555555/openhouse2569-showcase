@@ -1,0 +1,43 @@
+{
+  "world_frame": "map",
+  "origin": [
+    -1.0,
+    -1.0
+  ],
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "resolution_m": 0.05,
+  "wall_margin_m": 0.12,
+  "obstacle_ttl_s": 4.0,
+  "demo_only": true,
+  "targets": [
+    {
+      "id": "A",
+      "x": -0.6,
+      "y": -0.6
+    },
+    {
+      "id": "B",
+      "x": -0.6,
+      "y": 0.6
+    },
+    {
+      "id": "C",
+      "x": 0.6,
+      "y": 0.6
+    },
+    {
+      "id": "D",
+      "x": 0.6,
+      "y": -0.6
+    }
+  ],
+  "waypoints_file": "/home/robot/maps/open_house_waypoints.json",
+  "physical_size_m": [
+    2.0,
+    2.0
+  ],
+  "bounds_kind": "map_grid"
+}
