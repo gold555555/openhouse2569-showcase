@@ -1,0 +1,8 @@
+string request_id
+string destination_id
+builtin_interfaces/Time valid_until
+---
+uint16 error_code
+string error_msg
+---
+float32 distance_remaining_m

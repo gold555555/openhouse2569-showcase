@@ -1,0 +1,4 @@
+std_msgs/Header header
+string observation_id
+builtin_interfaces/Time generated_at
+string description
